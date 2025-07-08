@@ -1,4 +1,4 @@
-### 07-07-2025
+07-07-2025
 
 We worked on woodworking using hand tools such as saws, files, and chisels to shape wood pieces accurately.
 We practiced soldering electrical components to build simple but functional circuits on a through hole PCB.
