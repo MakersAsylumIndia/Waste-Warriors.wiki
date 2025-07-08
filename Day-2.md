@@ -1,1 +1,2 @@
 We learned to use power tools like electric drills and a belt sander to work more efficiently and accurately with materials. We also explored CAD software and 3D printing, gaining an understanding of designing detailed parts and producing them with precision. In addition, we learned to operate a laser cutter and printer, which helped us create clean, accurate cuts and engravings for our projects.
+![IMG20250708152900](https://github.com/user-attachments/assets/ec05b9ab-f4c1-405a-a9db-2a7cb475236b)
